@@ -23,6 +23,10 @@ Statistical arbitrage modeled as a Markov decision process and learned with tabu
 
 Built in my Undergraduate Research Opportunities Programme project (Jan–Apr 2025, Prof. Ren Weiqing) and since extended into a tested Python toolkit for European and path-dependent options (Asian, barrier, lookback, binary) and Value-at-Risk. Every estimator reports a standard error and is checked against closed-form prices; antithetic sampling and control variates are compared on equal footing.
 
+### [Differential Equations in Credit Risk](https://github.com/melodymaxiyao/credit-risk-differential-equations) — Self-directed project
+
+Survival under a default intensity, credit-rating migration through the Kolmogorov forward equation, and Vasicek/CIR bond prices through Riccati equations. Euler, Heun and RK4 solvers are checked against closed forms; their observed orders of accuracy match theory.
+
 ### [Adaptive Multi-Scale Transformer for Green-Energy Stock Returns](https://github.com/melodymaxiyao/green-energy-adaptive-transformer) — Published in *Computers*
 
 A PathFormer-style multi-scale Transformer in PyTorch on 43,571 stock–date samples from 17 green-energy stocks (2016–2026), forecasting 5-, 10- and 20-day returns. Controlled comparisons of static vs. sample-dependent routing over five seeds, with a joint seed-and-date block bootstrap and Holm correction.
