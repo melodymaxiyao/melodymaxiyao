@@ -1,12 +1,10 @@
 # Hi, I'm Xiyao Ma — Melody
 
-I'm a Statistics undergraduate at the **National University of Singapore (NUS)**, with a second major in Economics. My hometown is **Beijing, China**.
+Statistics undergraduate at the **National University of Singapore (NUS)**, with a second major in Economics; exchange student at **Cornell University** in Fall 2025. I work on applied statistics, biostatistics, and quantitative finance.
 
-My English name is **Melody**. I chose the name because singing has been part of my life since childhood — I joined my school choir in preschool and continued singing in choirs in university.
+Across projects, I care most about one question: **does the result still hold once it is evaluated carefully?** In practice that means matched null benchmarks, honest uncertainty estimates, and tests that check numerical methods against closed-form answers.
 
-In Fall 2025, I spent a semester at **Cornell University** as an exchange student, where I further explored regression, econometrics, actuarial science, and quantitative modeling.
-
-My interests lie at the intersection of applied statistics, quantitative finance, and biostatistics. Across projects, I care most about one question: **does the result still hold once it is evaluated carefully?** In practice that means matched null benchmarks, honest uncertainty estimates, and tests that check numerical methods against closed-form answers.
+📧 [maxiyao@u.nus.edu](mailto:maxiyao@u.nus.edu) · 💼 [LinkedIn](https://www.linkedin.com/in/maxiyao/)
 
 ## Publications
 
@@ -14,6 +12,10 @@ My interests lie at the intersection of applied statistics, quantitative finance
 - **Ma X**, Yang C. An adaptive multi-scale Transformer for green-energy stock return forecasting: A controlled evaluation of static scale aggregation and sample-dependent routing. *Computers*. 2026;15(11):845. [doi:10.3390/computers15110845](https://doi.org/10.3390/computers15110845) · [code](https://github.com/melodymaxiyao/green-energy-adaptive-transformer)
 
 ## Featured Projects
+
+### Multivariate GWAS of Common Oral Diseases — Published in *Frontiers in Genetics*
+
+Applied genetic-correlation analysis and Genomic Structural Equation Modeling to FinnGen summary statistics for four oral diseases, then ran a multivariate genome-wide association analysis that identified 96 associated loci. Bayesian fine-mapping found 53 high-confidence variants (PIP > 0.8), and gene-level and transcriptome-wide analyses with MAGMA and cTWAS prioritized the candidate genes CPSF1 and SLC20A2.
 
 ### [Adaptive Pairs Trading via Reinforcement Learning](https://github.com/melodymaxiyao/rl-pairs-trading-thesis) — Honours thesis
 
@@ -25,7 +27,7 @@ Built in my Undergraduate Research Opportunities Programme project (Jan–Apr 20
 
 ### [Differential Equations in Credit Risk](https://github.com/melodymaxiyao/credit-risk-differential-equations) — Self-directed project
 
-Survival under a default intensity, credit-rating migration through the Kolmogorov forward equation, and Vasicek/CIR bond prices through Riccati equations. Euler, Heun and RK4 solvers are checked against closed forms; their observed orders of accuracy match theory.
+Survival under a default intensity, credit-rating migration through the Kolmogorov forward equation, and Vasicek/CIR bond prices through Riccati equations. Euler, Heun, and RK4 solvers are checked against closed forms; their observed orders of accuracy match theory.
 
 ### [Adaptive Multi-Scale Transformer for Green-Energy Stock Returns](https://github.com/melodymaxiyao/green-energy-adaptive-transformer) — Published in *Computers*
 
@@ -35,10 +37,10 @@ A PathFormer-style multi-scale Transformer in PyTorch on 43,571 stock–date sam
 
 A multi-stage recommendation framework combining MCA, Gaussian Mixture Models, Random Forest classification, and XGBoost ranking to match clients with financial advisors.
 
-## Areas of Interest
-
-Biostatistics · Causal Inference · Quantitative Finance · Statistical Learning · Time Series
-
 ## Tools
 
 Python (PyTorch, pandas, NumPy, XGBoost, Matplotlib) · R · SAS · SQL · Stata · Git/GitHub · Excel/VBA
+
+## About me
+
+My hometown is Beijing, China. I chose the English name Melody because singing has been part of my life since childhood: I joined my school choir in preschool and have kept singing in choirs at university.
