@@ -2,7 +2,7 @@
 
 Statistics undergraduate at the **National University of Singapore (NUS)**, with a second major in Economics; exchange student at **Cornell University** in Fall 2025. I work on applied statistics, biostatistics, and quantitative finance.
 
-Across projects, I care most about one question: **does the result still hold once it is evaluated carefully?** In practice that means matched null benchmarks, honest uncertainty estimates, and tests that check numerical methods against closed-form answers.
+I apply statistics across fields: genetic epidemiology (a GWAS of four oral diseases), equity markets (pairs trading, stock forecasting, and option pricing), credit and bonds (internships at GIC and Bank of China), and the PC industry (an internship at Lenovo). Two lessons keep coming back: a more complex model is worth using when a fair comparison shows that it helps, and how far a result generalizes depends on the data behind it.
 
 📧 [maxiyao@u.nus.edu](mailto:maxiyao@u.nus.edu) · 💼 [LinkedIn](https://www.linkedin.com/in/maxiyao/)
 
