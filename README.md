@@ -1,6 +1,6 @@
 # Hi, I'm Xiyao Ma — Melody
 
-Statistics undergraduate at the **National University of Singapore (NUS)**, with a second major in Economics; exchange student at **Cornell University** in Fall 2025. I work on applied statistics, biostatistics, and quantitative finance.
+Statistics undergraduate at the **National University of Singapore (NUS)**, with a second major in Economics; exchange student at **Cornell University** in Fall 2025.
 
 I apply statistics across fields: genetic epidemiology (a GWAS of four oral diseases), equity markets (pairs trading, stock forecasting, and option pricing), credit and bonds (internships at GIC and Bank of China), and the PC industry (an internship at Lenovo). Two lessons keep coming back: a more complex model is worth using when a fair comparison shows that it helps, and how far a result generalizes depends on the data behind it.
 
@@ -13,9 +13,15 @@ I apply statistics across fields: genetic epidemiology (a GWAS of four oral dise
 
 ## Featured Projects
 
-### Multivariate GWAS of Common Oral Diseases — Published in *Frontiers in Genetics*
+### Multivariate GWAS of Common Oral Diseases — Research with Dr. Xiumei Zheng (May 2025 – May 2026)
 
-Applied genetic-correlation analysis and Genomic Structural Equation Modeling to FinnGen summary statistics for four oral diseases, then ran a multivariate genome-wide association analysis that identified 96 associated loci. Bayesian fine-mapping found 53 high-confidence variants (PIP > 0.8), and gene-level and transcriptome-wide analyses with MAGMA and cTWAS prioritized the candidate genes CPSF1 and SLC20A2.
+Do four seemingly distinct oral diseases share genetic risk factors?
+
+- **Publication:** first-author paper in *Frontiers in Genetics* (2026). [doi:10.3389/fgene.2026.1807175](https://doi.org/10.3389/fgene.2026.1807175)
+- **Data:** FinnGen GWAS summary statistics for four oral diseases.
+- **Methods:** genetic-correlation analysis and Genomic Structural Equation Modeling to construct a latent genetic disease factor; multivariate GWAS; Bayesian fine-mapping; gene-level and transcriptome-wide association analyses with MAGMA and cTWAS. I restructured the data and checked each method's assumptions where published scripts expected different formats or conditions.
+- **Findings:** 104 genome-wide significant SNPs across 96 loci; fine-mapping prioritized 53 high-confidence variants (PIP > 0.8), giving laboratory researchers a shortlist for experimental follow-up; candidate genes include CPSF1 and SLC20A2.
+- **Generalizability:** the data come mainly from people of European ancestry. In response to peer review, we documented the ancestry composition of the reference data, discussed how Finland's founder population can sharpen fine-mapping yet limit generalization, and proposed replication in cohorts of diverse ancestry.
 
 ### [Adaptive Pairs Trading via Reinforcement Learning](https://github.com/melodymaxiyao/rl-pairs-trading-thesis) — Honours thesis
 
@@ -29,9 +35,9 @@ Built in my Undergraduate Research Opportunities Programme project (Jan–Apr 20
 
 Survival under a default intensity, credit-rating migration through the Kolmogorov forward equation, and Vasicek/CIR bond prices through Riccati equations. Euler, Heun, and RK4 solvers are checked against closed forms; their observed orders of accuracy match theory.
 
-### [Adaptive Multi-Scale Transformer for Green-Energy Stock Returns](https://github.com/melodymaxiyao/green-energy-adaptive-transformer) — Published in *Computers*
+### [Adaptive Multi-Scale Transformer for Green-Energy Stock Returns](https://github.com/melodymaxiyao/green-energy-adaptive-transformer) — First-author paper
 
-A PathFormer-style multi-scale Transformer in PyTorch on 43,571 stock–date samples from 17 green-energy stocks (2016–2026), forecasting 5-, 10- and 20-day returns. Controlled comparisons of static vs. sample-dependent routing over five seeds, with a joint seed-and-date block bootstrap and Holm correction.
+A PathFormer-style multi-scale Transformer in PyTorch on 43,571 stock–date samples from 17 green-energy stocks (2016–2026), forecasting 5-, 10- and 20-day returns. Controlled comparisons of static vs. sample-dependent routing over five seeds, with a joint seed-and-date block bootstrap and Holm correction. Published in *Computers* (2026).
 
 ### [NUS Datathon 2025 — Financial Advisor Matching & Ranking](https://github.com/melodymaxiyao/nus-datathon-2025-advisor-matching) — 3rd Place, Advanced Category
 
