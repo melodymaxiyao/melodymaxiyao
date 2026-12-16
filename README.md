@@ -6,22 +6,35 @@ My English name is **Melody**. I chose the name because singing has been part of
 
 In Fall 2025, I spent a semester at **Cornell University** as an exchange student, where I further explored regression, econometrics, actuarial science, and quantitative modeling.
 
-My interests lie at the intersection of applied statistics, machine learning, quantitative research, and financial data analysis. I particularly enjoy projects that combine rigorous empirical evaluation with practical applications.
+My interests lie at the intersection of applied statistics, quantitative finance, and biostatistics. Across projects, I care most about one question: **does the result still hold once it is evaluated carefully?** In practice that means matched null benchmarks, honest uncertainty estimates, and tests that check numerical methods against closed-form answers.
+
+## Publications
+
+- **Ma X**, Zheng X. Multivariate GWAS reveals shared genetic basis of common oral diseases. *Frontiers in Genetics*. 2026;17:1807175. [doi:10.3389/fgene.2026.1807175](https://doi.org/10.3389/fgene.2026.1807175)
+- **Ma X**, Yang C. An adaptive multi-scale Transformer for green-energy stock return forecasting: A controlled evaluation of static scale aggregation and sample-dependent routing. *Computers*. 2026;15(11):845. [doi:10.3390/computers15110845](https://doi.org/10.3390/computers15110845) · [code](https://github.com/melodymaxiyao/green-energy-adaptive-transformer)
 
 ## Featured Projects
 
-### [Adaptive Multi-Scale Transformer for Green-Energy Stock Return Forecasting](https://github.com/melodymaxiyao/green-energy-adaptive-transformer)
+### [Adaptive Pairs Trading via Reinforcement Learning](https://github.com/melodymaxiyao/rl-pairs-trading-thesis) — Honours thesis
 
-A research implementation for multi-scale equity-return forecasting using Daily and Weekly market data. The project evaluates Single, Fixed, Static, and Adaptive temporal-scale aggregation through controlled ablations, multi-seed inference, and router diagnostics.
+Statistical arbitrage modeled as a Markov decision process and learned with tabular Q-learning on stock pairs and factor-hedged residuals, in a Python walk-forward backtest on 834 reconstructed S&P 500 stocks. Double Q-learning with a pessimistic entry rule curbed overvalued entries, traded less as costs rose, and beat the Avellaneda–Lee rule by 7.3 bps/yr. Every result is judged against matched null benchmarks; an apparent one-month mean reversion turned out to be an artifact of rolling-mean subtraction.
 
-### [NUS Datathon 2025 — Financial Advisor Matching & Ranking](https://github.com/melodymaxiyao/nus-datathon-2025-advisor-matching)
+### [Monte Carlo Option Pricing & Variance Reduction](https://github.com/melodymaxiyao/monte-carlo-option-pricing) — Undergraduate research, NUS Mathematics
 
-3rd Place, Advanced Category. A multi-stage recommendation framework combining MCA, Gaussian Mixture Models, Random Forest classification, and XGBoost ranking to match clients with financial advisors.
+Built in my Undergraduate Research Opportunities Programme project (Jan–Apr 2025, Prof. Ren Weiqing) and since extended into a tested Python toolkit for European and path-dependent options (Asian, barrier, lookback, binary) and Value-at-Risk. Every estimator reports a standard error and is checked against closed-form prices; antithetic sampling and control variates are compared on equal footing.
+
+### [Adaptive Multi-Scale Transformer for Green-Energy Stock Returns](https://github.com/melodymaxiyao/green-energy-adaptive-transformer) — Published in *Computers*
+
+A PathFormer-style multi-scale Transformer in PyTorch on 43,571 stock–date samples from 17 green-energy stocks (2016–2026), forecasting 5-, 10- and 20-day returns. Controlled comparisons of static vs. sample-dependent routing over five seeds, with a joint seed-and-date block bootstrap and Holm correction.
+
+### [NUS Datathon 2025 — Financial Advisor Matching & Ranking](https://github.com/melodymaxiyao/nus-datathon-2025-advisor-matching) — 3rd Place, Advanced Category
+
+A multi-stage recommendation framework combining MCA, Gaussian Mixture Models, Random Forest classification, and XGBoost ranking to match clients with financial advisors.
 
 ## Areas of Interest
 
-Applied Statistics · Machine Learning · Quantitative Research · Time Series · Financial Data Analysis
+Biostatistics · Causal Inference · Quantitative Finance · Statistical Learning · Time Series
 
 ## Tools
 
-Python · R · PyTorch · scikit-learn · pandas · SQL · LaTeX
+Python (PyTorch, pandas, NumPy, XGBoost, Matplotlib) · R · SAS · SQL · Stata · Git/GitHub · Excel/VBA
