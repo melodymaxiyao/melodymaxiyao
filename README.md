@@ -13,7 +13,7 @@ I apply statistics across fields: genetic epidemiology (a GWAS of four oral dise
 
 ## Featured Projects
 
-### Multivariate GWAS of Common Oral Diseases — Research with Dr. Xiumei Zheng (May 2025 – May 2026)
+### Multivariate GWAS of Common Oral Diseases — Research collaboration with a dental researcher (May 2025 – May 2026)
 
 Do four seemingly distinct oral diseases share genetic risk factors?
 
